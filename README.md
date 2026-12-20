@@ -17,7 +17,7 @@
 
 Compare the concentration of sites around Atlanta with the spacing across the rest of Georgia. A statewide charging plan has to account for both patterns. This project uses OpenStreetMap destinations, parking and fuel locations, and county demographics to propose where Georgia could add chargers and how many outlets each station could have.
 
-## Optimizationi and Diversity
+## Optimization and Diversity
 | Planning decision | How the project handles it |
 | --- | --- |
 | **Where could a charger go?** | DBSCAN identifies clusters of destinations and vehicle-related locations, then each cluster center is moved to a nearby parking or fuel site. |
