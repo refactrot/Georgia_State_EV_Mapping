@@ -17,13 +17,12 @@
 
 Compare the concentration of sites around Atlanta with the spacing across the rest of Georgia. A statewide charging plan has to account for both patterns. This project uses OpenStreetMap destinations, parking and fuel locations, and county demographics to propose where Georgia could add chargers and how many outlets each station could have.
 
-## The decisions behind the map
-
+## Optimizationi and Diversity
 | Planning decision | How the project handles it |
 | --- | --- |
-| **Where could a charger go?** | DBSCAN identifies clusters of destinations and vehicle-related locations. Each cluster center is moved to a nearby parking or fuel site. |
-| **Which counties need more attention?** | Ray casting checks which counties contain candidate sites. Population density and median income help prioritize a second round of clustering for broader coverage. |
-| **How many outlets should a site have?** | The model uses the local concentration of vehicle-related locations as a proxy for activity. Capacity grows on a logarithmic scale and is capped at 14 outlets per station. |
+| **Where could a charger go?** | DBSCAN identifies clusters of destinations and vehicle-related locations, then each cluster center is moved to a nearby parking or fuel site. |
+| **Which counties need more attention?** | Ray casting checks which counties contain candidate sites, as well as population density and median income help prioritize a second round of clustering for broader coverage. |
+| **How many outlets should a site have?** | The model uses the local concentration of vehicle-related locations as a proxy for activity with capacity that grows on a logarithmic scale (capped at 14 outlets per station). |
 
 The [research notebook](main.ipynb) traces those decisions from the input CSVs to a GeoPackage of proposed sites and outlet counts. Running the original notebook end to end requires fixes to paths, dependencies, and code.
 
